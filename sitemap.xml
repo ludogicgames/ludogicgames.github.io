@@ -17,4 +17,68 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://ludogic.dev/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludogic.dev/blog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludogic.dev/es/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludogic.dev/blog/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ludogic.dev/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludogic.dev/blog/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludogic.dev/es/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludogic.dev/blog/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ludogic.dev/blog/what-is-b2b-gamification.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludogic.dev/blog/what-is-b2b-gamification.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludogic.dev/es/blog/que-es-la-gamificacion-b2b.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludogic.dev/blog/what-is-b2b-gamification.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ludogic.dev/es/blog/que-es-la-gamificacion-b2b.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludogic.dev/blog/what-is-b2b-gamification.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludogic.dev/es/blog/que-es-la-gamificacion-b2b.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludogic.dev/blog/what-is-b2b-gamification.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ludogic.dev/blog/gamified-virtual-campuses-duolingo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludogic.dev/blog/gamified-virtual-campuses-duolingo.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludogic.dev/es/blog/campus-virtuales-gamificados-duolingo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludogic.dev/blog/gamified-virtual-campuses-duolingo.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ludogic.dev/es/blog/campus-virtuales-gamificados-duolingo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludogic.dev/blog/gamified-virtual-campuses-duolingo.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludogic.dev/es/blog/campus-virtuales-gamificados-duolingo.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludogic.dev/blog/gamified-virtual-campuses-duolingo.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ludogic.dev/blog/pepsiman-advergaming-culture.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludogic.dev/blog/pepsiman-advergaming-culture.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludogic.dev/es/blog/pepsiman-advergaming-cultura.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludogic.dev/blog/pepsiman-advergaming-culture.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ludogic.dev/es/blog/pepsiman-advergaming-cultura.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ludogic.dev/blog/pepsiman-advergaming-culture.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ludogic.dev/es/blog/pepsiman-advergaming-cultura.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ludogic.dev/blog/pepsiman-advergaming-culture.html" />
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

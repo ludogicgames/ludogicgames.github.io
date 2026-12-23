@@ -1041,47 +1041,130 @@ main section h2 {
   }
 }
 
-/* ---------- Legal pages (Aviso Legal / Política de Privacidad) ---------- */
+/* ---------- Legal pages (Aviso Legal / Política de Privacidad) y
+   artículos de blog: misma columna de prosa larga, mismo patrón
+   tipográfico — .blog-article comparte los selectores de .legal-page
+   en vez de duplicarlos. ---------- */
 
-.legal-page {
+.legal-page,
+.blog-article {
   max-width: 720px;
   margin: 0 auto;
   padding: 4rem 1.5rem 6rem;
 }
 
-.legal-page h1 {
+.legal-page h1,
+.blog-article h1 {
   font-size: clamp(1.8rem, 3.4vw, 2.4rem);
   margin: 0 0 0.5rem;
 }
 
-.legal-page .legal-updated {
+.legal-page .legal-updated,
+.blog-article .blog-meta {
   color: var(--white-dim);
   font-size: 0.85rem;
   margin: 0 0 2.5rem;
 }
 
-.legal-page h2 {
+.legal-page h2,
+.blog-article h2 {
   font-size: 1.25rem;
   margin: 2.2rem 0 0.8rem;
 }
 
 .legal-page p,
-.legal-page li {
+.legal-page li,
+.blog-article p,
+.blog-article li {
   color: var(--white-dim);
 }
 
-.legal-page ul {
+.legal-page ul,
+.blog-article ul {
   padding-left: 1.2rem;
 }
 
-.legal-page li {
+.legal-page li,
+.blog-article li {
   margin-bottom: 0.5rem;
 }
 
-.legal-back {
+.legal-back,
+.blog-back {
   display: inline-block;
   margin-top: 3rem;
   font-size: 0.85rem;
+}
+
+.blog-article a,
+.blog-index a.blog-card {
+  color: var(--white);
+}
+
+.blog-article blockquote {
+  margin: 1.5rem 0;
+  padding: 0.2rem 0 0.2rem 1.2rem;
+  border-left: 2px solid var(--red);
+  color: var(--white);
+  font-style: italic;
+}
+
+/* ---------- Índice del blog: tarjetas con las 3 entradas ---------- */
+
+.blog-index {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 6rem;
+}
+
+.blog-index h1 {
+  font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+  margin: 0 0 0.6rem;
+}
+
+.blog-index .blog-index-intro {
+  color: var(--white-dim);
+  max-width: 560px;
+  margin: 0 0 3rem;
+}
+
+.blog-index-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.blog-card {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.75rem;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.blog-card:hover,
+.blog-card:focus-visible {
+  border-color: var(--red-soft);
+  background-color: rgba(244, 248, 251, 0.04);
+}
+
+.blog-card .blog-meta {
+  display: block;
+  color: var(--white-dim);
+  font-size: 0.82rem;
+  margin: 0 0 0.5rem;
+}
+
+.blog-card h2 {
+  font-family: 'Poppins', 'Jost', Arial, sans-serif;
+  font-size: 1.2rem;
+  margin: 0 0 0.6rem;
+  color: var(--white);
+}
+
+.blog-card p {
+  color: var(--white-dim);
+  margin: 0;
 }
 
 /* ---------- Banner de cookies ---------- */

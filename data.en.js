@@ -17,6 +17,7 @@ const NAV_LINKS = [
   { label: 'Home', href: '#inicio' },
   { label: 'What we do', href: '#plantas' },
   { label: 'Methodology', href: '#metodologia' },
+  { label: 'Blog', href: '/blog/' },
   { label: 'Portfolio', href: '#portfolio', hidden: true },
   { label: 'Contact', href: '#contacto', cta: true },
 ];
